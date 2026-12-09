@@ -83,7 +83,7 @@ The first test looked significant, but the effect was largely caused by censorin
 ├── sql/            BigQuery queries (01–04), run in order
 ├── outputs/        Query results exported as CSV (Tableau data sources)
 ├── notebooks/      Significance tests (Python)
-└── dashboard/      Tableau workbook and dashboard screenshot
+└── dashboards/      Tableau workbook and dashboard screenshot
 ```
 
 ## Next steps
