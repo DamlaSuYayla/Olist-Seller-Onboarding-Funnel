@@ -1,0 +1,11 @@
+origin,leads,closed_deals,made_first_sale,active_sellers,lead_to_deal_rate,deal_to_sale_rate
+organic_search,2296,271,111,59,0.118,0.41
+paid_search,1586,195,100,41,0.123,0.513
+social,1350,75,31,18,0.056,0.413
+unknown,1159,193,84,45,0.167,0.435
+direct_traffic,499,56,31,15,0.112,0.554
+email,493,15,6,3,0.03,0.4
+referral,284,24,9,5,0.085,0.375
+other,150,4,2,2,0.027,0.5
+display,118,6,2,1,0.051,0.333
+other_publicities,65,3,0,0,0.046,0.0

@@ -1,0 +1,16 @@
+business_segment,deals,made_first_sale,deal_to_sale_rate,median_days_to_first_sale,avg_review_score
+home_decor,83,39,0.47,56,4.06
+health_beauty,77,41,0.532,43,4.51
+car_accessories,64,29,0.453,68,3.95
+household_utilities,58,39,0.672,51,4.41
+construction_tools_house_garden,54,30,0.556,50,4.29
+audio_video_electronics,45,26,0.578,52,3.93
+pet,26,16,0.615,36,4.31
+computers,25,10,0.4,33,4.39
+sports_leisure,22,12,0.545,19,4.55
+food_supplement,21,7,0.333,44,4.17
+food_drink,20,9,0.45,84,4.43
+bags_backpacks,19,12,0.632,29,4.63
+bed_bath_table,17,10,0.588,22,4.13
+toys,15,10,0.667,23,4.04
+fashion_accessories,15,6,0.4,72,4.46
