@@ -6,7 +6,6 @@ An end-to-end funnel analysis of seller acquisition and activation on [Olist](ht
 
 **📊 [Interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/damla.su.yayla/viz/OlistSellerOnboardingFunnel/Dashboard1)**
 
-<img width="3080" height="1902" alt="Dashboard 1" src="https://github.com/user-attachments/assets/1e73ead6-f5f3-445e-a7b1-250a22190c02" />
 
 
 **Tools:** BigQuery (SQL) · Python (statsmodels) · Tableau
